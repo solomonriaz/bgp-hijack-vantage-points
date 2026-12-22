@@ -13,6 +13,11 @@ The question here: in a simulated AS-level Internet with realistic routing polic
   - Learnt placements are almost all stub networks.
 - **The exact optimum adds little.** An exact ILP placement for the same training hijacks gains at most 2.6 points of test coverage over greedy.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="Well-chosen monitors see far more of the hard-to-spot hijacks. Line chart: Share of customer-scoped hijacks seen, by number of monitors, in a simulated internet">
+</picture>
+
 ## Method
 
 **Topology** ([`src/topology.py`](src/topology.py)). 4,012 ASes in three tiers, with business relationships:
