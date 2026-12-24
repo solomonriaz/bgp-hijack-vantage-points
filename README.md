@@ -1,5 +1,7 @@
 # Where to put BGP vantage points to see hijacks
 
+[![tests](https://github.com/solomonriaz/bgp-hijack-vantage-points/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/bgp-hijack-vantage-points/actions/workflows/tests.yml)
+
 Route collectors such as RouteViews, RIPE RIS and commercial BGP monitors detect prefix hijacks only if some AS feeding them has picked the bogus route. Most of their peers are large, well-connected networks.
 
 The question here: in a simulated AS-level Internet with realistic routing policies, how much of each kind of hijack do *k* vantage points see? How much better than "peer with the biggest networks" can a placement chosen from simulated hijacks do?
